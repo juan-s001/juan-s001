@@ -1,4 +1,4 @@
-software engineer — product security & ai security
+engineer — product security & ai security
 
 - [Doorkeeper](https://github.com/juan-s001/Doorkeeper) — AI agent security gateway for governing LLM tool use.
 - [purpleguard-code-review](https://github.com/juan-s001/purpleguard-code-review) — Local-first deterministic AppSec (SAST, Secrets, IaC) + portable, multi-model code review with deterministic verdicts.
